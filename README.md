@@ -1,3 +1,4 @@
+#项目已过期
 # WXBOT — 本地微信 AI 助手（读取本地库 + DeepSeek 回复 + Hook 发送）
 
 [![CI](https://github.com/Gusion1017/WXBOT/actions/workflows/ci.yml/badge.svg)](https://github.com/Gusion1017/WXBOT/actions/workflows/ci.yml)
